@@ -2,11 +2,18 @@
 {
   "name": "PaisaTrack",
   "short_name": "PaisaTrack",
-  "description": "Simple Income and Expense Manager",
+  "description": "Income and Expense Manager",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#138a43",
-  "orientation": "portrait"
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./PaisaTrack-icon-192(1).png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
 }
