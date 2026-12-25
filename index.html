@@ -1,9 +1,8 @@
-
 <!DOCTYPE html>
 <html lang="hi">
-  <link rel="icon" type="image/png" href="public/icon.png">
-<link rel="apple-touch-icon" href="public/icon.png">
 <head>
+<link rel="icon" type="image/png" href="public/icon.png">
+<link rel="apple-touch-icon" href="public/icon.png">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#16864a">
@@ -98,9 +97,11 @@ footer{text-align:center;color:#7a8491;font-size:12px;padding:14px 8px 22px}
 }
 @keyframes ptLogoIn{from{opacity:0;transform:translateY(12px) scale(.92)}to{opacity:1;transform:translateY(0) scale(1)}}
 @media(prefers-reduced-motion:reduce){#ptSplash{transition:none}.ptSplashLogo{animation:none}}
-\n</style>
+
+</style>
 </head>
-<body>\n
+<body>
+
 <div id="ptSplash" aria-label="PaisaTrack loading screen">
   <div class="ptSplashCard">
     <img class="ptSplashLogo" src="public/icon.png" alt="PaisaTrack app icon"
@@ -163,7 +164,8 @@ footer{text-align:center;color:#7a8491;font-size:12px;padding:14px 8px 22px}
 <div class="modal-actions"><button type="button" id="restoreCancel">Cancel</button><button type="button" class="good" id="restoreOK">Restore</button></div></div></div>
 
 <script>
-'use strict';\n
+'use strict';
+
 // Show the branded splash briefly, then reveal the ledger.
 window.addEventListener('load', () => {
   const splash = document.getElementById('ptSplash');
@@ -502,3 +504,5 @@ function ptShare(){
  
 </body>
 </html>
+
+
